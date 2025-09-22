@@ -5,6 +5,8 @@
 
 This repository contains the user interface demonstration for our CFO Helper Agent project, showcasing an intuitive financial scenario planning tool designed for startup CFOs and financial decision-makers.
 
+**Note**: This is not our final hackathon repository. It’s only a demo to showcase the frontend UI using mock data, with no backend.
+
 ## 🎯 Project Overview
 
 The CFO Helper Agent is a web-based financial simulation tool that enables Chief Financial Officers to model various business scenarios and understand their impact on key financial metrics such as runway, revenue, and expenses.
@@ -47,7 +49,7 @@ The CFO Helper Agent is a web-based financial simulation tool that enables Chief
 
 ### Running the Demo
 1. Clone or download this repository
-2. Open `index.html` or `index1.html` in your web browser
+2. Open `index.html` in your web browser
 3. Start exploring the financial scenarios!
 
 ```bash
@@ -140,10 +142,6 @@ This project was developed as part of our Team XD submission for HackWithHyderab
 
 Our team focused on creating an exceptional user interface that makes complex financial modeling accessible and engaging for busy CFOs. We believe that good financial tools should be both powerful and intuitive.
 
-## 🎯 Demo Files
-
-- `index.html` - Original version with basic functionality
-- `index1.html` - Enhanced version with improved UI, better error handling, and Lucide icons
 
 ## 📄 License
 
@@ -151,6 +149,5 @@ This project is developed for hackathon demonstration purposes.
 
 ---
 
-**Note**: This is a demonstration application using mock data. For production use, integrate with real financial data sources and implement appropriate security measures.
 
 **Hackathon**: HackWithHyderabad | **Team**: XD | **Project**: CFO Helper Agent
